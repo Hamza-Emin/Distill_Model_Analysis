@@ -43,6 +43,6 @@
 
 ## Saved Model Files
 - `big_model.pth` → Teacher weights
-- `small_model.pth` → Student supervised weights
+- `small_model.pth` → Student  weights
 - `student_distilled.pth` → Student KD from scratch
 - `student_distilled_fine_tune.pth` → Student KD after pretraining
